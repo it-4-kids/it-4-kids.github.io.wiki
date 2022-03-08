@@ -6,7 +6,7 @@
     * Logo-URL eingebunden
     * Location-Link nur, wenn gesetzt
     * Topics eingebunden
-* noch offen: Sprachen anzeigen (via Mapping-Tabelle Code->Sprache)
+    * Sprachen anzeigen (via Mapping-Tabelle Code->Sprache)
 
 # 2022-02-01
 
